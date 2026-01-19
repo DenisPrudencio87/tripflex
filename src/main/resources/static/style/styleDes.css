@@ -1,0 +1,134 @@
+.menu-filtros {
+  list-style: none;
+  display: flex;           
+  justify-content: center;    
+  gap: 20px;                  
+  padding: 0;
+  margin: 30px 0;
+}
+.menu-filtros li {
+  padding: 5px 12px;
+  background-color: #dddddd;
+  color: black;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+.menu-filtros li:hover {
+  background-color: #4c9ffd;
+  transform: scale(1.05);
+}
+.rutas-container {
+  justify-content: center;
+  width: 100%;
+  height: auto;
+  margin: 40px 0;
+}
+
+.ruta-card {
+  display: flex;
+  background: white;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+  overflow: hidden;
+}  
+/* Imagen */
+.ruta-imagen img {
+  width: 500px;
+  height: 100%;
+  object-fit: cover;
+
+}
+
+/* Información */
+.ruta-info {
+  padding: 20px 25px;
+  flex: 1;
+}
+
+.ruta-info h3 {
+  margin-bottom: 10px;
+  color: #0f2a44;
+}
+
+/* Valoración */
+.valoracion {
+  display: flex;
+  align-items: center;
+  gap: 3px;
+  margin-bottom: 5px;
+}
+
+.estrella {
+  color: gold;
+  font-size: 20px;
+}
+
+.puntuacion {
+  margin-left: 8px;
+  font-weight: bold;
+}
+
+/* Comentarios */
+.comentarios {
+  display: inline-block;
+  margin-bottom: 15px;
+  color: #4c9ffd;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.comentarios:hover {
+  text-decoration: underline;
+}
+
+/* Botones */
+.acciones {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.acciones button {
+  padding: 8px 15px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.btn-detalles {
+  background-color: #e4ebf3;
+  color: #0f2a44;
+}
+
+.btn-ruta {
+  background-color: #0f2a44;
+  color: white;
+}
+
+.btn-detalles:hover,
+.btn-ruta:hover {
+  opacity: 0.85;
+}
+
+/* Cotizar */
+.cotizar {
+  margin-top: 10px;
+}
+
+.btn-cotizar {
+  width: 100%;
+  padding: 12px;
+  background-color: #4c9ffd;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.btn-cotizar:hover {
+  background-color: #3b8ae0;
+}

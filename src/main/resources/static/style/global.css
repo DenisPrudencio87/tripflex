@@ -1,0 +1,202 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+body {
+  background: linear-gradient(180deg, #f5f7fa, #e4ebf3);
+  color: #2c3e50;
+  line-height: 1.6;
+}
+#contenido{
+  padding: 40px;
+}
+.navbar {
+  backdrop-filter: blur(6px);
+  background-color: rgba(255, 255, 255, 0.8);
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+  display: flex;
+  box-sizing: border-box;
+  z-index: 1000;
+  position: fixed;
+  top: 0;
+  left: 0;
+  justify-content: right; 
+  gap: 20px;
+  padding: 20px 30px;
+  font-family: 'Arial', sans-serif;
+  font-size: 17px;
+  width: 100%;
+}
+.navbar a {
+  color: #0f2a44;
+  text-decoration: none;
+  font-weight: bold;
+  transition: color 0.3s ease;
+}
+.navbar a:hover {
+  color: #4c9ffd;
+}
+.botonenc {
+  background-color: #0f2a44;
+  color: white !important;
+  padding: 5px;
+  padding-left: 12px;
+  padding-right: 12px;
+  border-radius: 8px;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+.botonenc:hover {
+  background-color: #4c9ffd;
+  color: white;
+}
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5);
+  z-index: 9998; /* Debajo del formulario */
+  display: none;
+}
+.modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0,0,0,0.6);
+    justify-content: center;
+    align-items: center;
+    z-index: 999;
+}
+h3 {
+    font-weight: bold;
+}
+.modal-contenido {
+    gap: 20px;
+    margin-top: 20px;
+    background: white;
+    padding: 20px;
+    border-top: 2px solid #ccc;
+    border-radius: 20px;
+    text-align: center;
+    max-width: 400px;
+    width: 90%;
+    position: relative;
+}
+.modal-flex {
+    display: flex;
+    gap: 20px;
+    align-items: flex-start;
+}
+.modal-imagen img {
+    width: 200px;
+    height: auto;
+    border-radius: 8px;
+}
+.modal-detalles {
+    flex: 1;
+}
+.cerrar-modal {
+    position: absolute;
+    top: 10px;
+    right: 15px;
+    font-size: 24px;
+    cursor: pointer;
+}
+.registro-container h3 {
+  color: #0f2a44;
+  margin-bottom: 20px;
+  font-size: 20px;
+  margin-right: 20px;
+}
+.registro-container input {
+  width: 90%;
+  padding: 10px;
+  margin: 10px 0;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+}
+.registro-container button {
+  background-color: #0f2a44;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 25px;
+  margin-top: 15px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background-color 0.3s;
+}
+.registro-container button:hover {
+  background-color: #0f2a44;
+}
+.cerrar-formulario {
+  background: none;
+  border: none;
+  color: white;
+  font-size: 15px;
+  position: absolute;
+  top: 5px;
+  right: 15px;
+  cursor: pointer;
+}
+.cerrar-formulario:hover {
+  color: #4c9ffd;
+}
+.alerta {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background-color: #4CAF50;
+  color: white;
+  padding: 20px 30px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.3);
+  font-size: 18px;
+  z-index: 10000;
+}
+/* Para mostrar el formulario con transición */
+.registro-container {
+  background-color: #fff;
+  width: 350px;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0px 0px 20px rgba(0, 0, 0, 0.2);
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  display: none; /* Inicialmente oculto */
+  transition: opacity 0.3s ease-in-out, transform 0.3s ease-in-out;
+  z-index: 9999;
+}
+.registro-container.visible {
+  display: block;
+  opacity: 1;
+  transform: translate(-50%, -50%) scale(1);
+}
+section {
+    margin: 50px auto;
+    padding: 40px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+section h2 {
+    margin-bottom: 20px;
+    font-size: 1.8rem;
+    color: #0f2a44;
+}
+footer{
+  padding: 10px;
+  text-align: center;
+  width: 100%;
+  background-color: #0f2a44;
+  color: #fff;
+}

@@ -1,0 +1,139 @@
+<!-- primer commit-->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Agencia de Viajes</title>
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Enlace al CSS externo -->
+    <link rel="stylesheet" href="../static/style/global.css">
+    <link rel="stylesheet" href="../static/style/style.css">
+</head>
+<body>
+<header>
+    <nav class="navbar">
+      <a href="index.html">INICIO</a>
+      <a href="destinos.html">DESTINOS</a>
+      <a href="#" class="botonenc" onclick="mostrarFormulario()">Iniciar Sesión</a>
+      <a href="#" class="botonenc" onclick="mostrarFormulario()">Registrarse</a>
+    </nav>
+</header>
+
+<section class="portada">
+  <div class="portada-contenido">
+    <p style="color:white; font-size: 70px; font-weight: bold;">Viaja sin límites</p>
+    <p style="font-size: 20px; margin-top: -18px;">Descubre destinos increíbles y planifica tu próxima aventura.</p>
+  </div>
+</section>
+
+<section>
+    <!-- FORMULARIO DE REGISTRO (INICIALMENTE OCULTO) -->
+    <div id="overlay" class="overlay"></div>
+    <div id="registro-container" class="registro-container">
+      <button type="button" class="cerrar-formulario" onclick="cerrarFormulario()">X</button>
+      <h3>Formulario de Registro</h3>
+      <form id="form-registro" action="ruta_al_backend" method="POST">
+        <input type="text" placeholder="Nombre" required style="width:100%; margin-bottom:10px;">
+        <input type="email" placeholder="Correo electrónico" required style="width:100%; margin-bottom:10px;">
+        <input type="tel" placeholder="Teléfono" required style="width:100%; margin-bottom:10px;"> <!-- Campo para Teléfono -->
+        <textarea placeholder="Dirección" required style="width:100%; margin-bottom:10px;"></textarea>
+        <button type="submit" style="cursor:pointer; padding: 8px 12px; background:#007bff; color:white; border:none; border-radius:4px;">
+          Registrar
+        </button>
+      </form>
+    </div>
+</section>
+<div id="contenido">
+    <div class="ubicacion-flotante">
+
+  <div class="mapa">
+    <iframe 
+      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3281.131944662342!2d-75.20160448746458!3d-12.047274066221235!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x910e979ec9e0a7c9%3A0xfc772b2952606584!2sUniversidad%20Continental%20-%20Campus%20Huancayo!5e0!3m2!1ses!2spe!4v1768802301332!5m2!1ses!2spe"
+      loading="lazy"
+      referrerpolicy="no-referrer-when-downgrade">
+    </iframe>
+  </div>
+</div>
+
+<section class="layout-opiniones">
+  <!-- COLUMNA IZQUIERDA: OPINIONES -->
+  <div class="col-opiniones">
+    <h2>Opiniones de viajeros</h2>
+
+    <div class="opinion-card">
+      <img src="https://i.pravatar.cc/80?img=15" class="avatar">
+
+      <div class="opinion-contenido">
+        <h4>@ana_travel</h4>
+        <p>
+          Me encantó la experiencia, las rutas son claras y muy bien explicadas.
+        </p>
+
+        <div class="acciones">
+          <button>👍 10</button>
+          <button>👎 1</button>
+          <br>
+        </div>
+      </div>
+    </div>
+
+    <div class="opinion-card">
+      <img src="https://i.pravatar.cc/80?img=22" class="avatar">
+
+      <div class="opinion-contenido">
+        <h4>@marco_aventura</h4>
+        <p>
+          La publicidad no molesta y la información es muy útil. Volvería a usarla.
+        </p>
+
+        <div class="acciones">
+          <button>👍 6</button>
+          <button>👎 0</button>
+          <br>
+        </div>
+      </div>
+    </div>
+    <div class="opinion-card">
+      <img src="https://i.pravatar.cc/80?img=22" class="avatar">
+
+      <div class="opinion-contenido">
+        <h4>@marco_aventura</h4>
+        <p>
+          La publicidad no molesta y la información es muy útil. Volvería a usarla.
+        </p>
+
+        <div class="acciones">
+          <button>👍 6</button>
+          <button>👎 0</button>
+          <br>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- COLUMNA DERECHA: PUBLICIDAD -->
+    <aside class="col-publicidad">
+        <h3>Publicidad</h3>
+
+        <div class="banner">
+            <img src="https://via.placeholder.com/300x250?text=Tu+Publicidad+aquí">
+        </div>
+
+        <div class="banner">
+            <img src="https://via.placeholder.com/300x250?text=Oferta+de+Viajes">
+        </div>
+    </aside>
+</section>
+</div>
+<footer>
+    <p>© 2026 Agencia de Viajes</p>
+</footer>
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+<!-- javascrip local -->
+<script src="../static/script/global.js"></script>
+
+</body>
+</html>

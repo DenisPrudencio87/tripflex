@@ -1,0 +1,121 @@
+.portada {
+  position: relative;
+  margin-top: 0px;
+  width: 100%;              /* FULL ancho */
+  height: 500px;             /* panorámico */
+  background-image: url("https://blog.incarail.com/wp-content/uploads/2024/10/cordillera-huaytapallana.jpg");
+  background-size: cover;
+  background-position: center;
+}
+
+/* overlay oscuro */
+.portada::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.4); /* MÁS OSCURO */
+  z-index: 1;
+}
+
+/* texto encima */
+.portada-contenido {
+  position: relative;
+  z-index: 2;
+  height: 100%;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+.ubicacion-flotante {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  width: 380px;
+  background: white;
+  border-radius: 15px;
+  padding: 10px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.25);
+  z-index: 9999;
+}
+
+.ubicacion-flotante iframe {
+  width: 100%;
+  height: 200px;
+  border: none;
+  border-radius: 10px;
+}
+
+
+.layout-opiniones {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr; /* izquierda más grande */
+  gap: 30px;
+  max-width: 1200px;
+}
+
+/* OPINIONES */
+.col-opiniones h2 {
+  color: #0f2a44;
+}
+
+.opinion-card {
+  display: flex;
+  gap: 20px;
+  background: white;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+  margin-bottom: 20px;
+  padding: 10px;
+}
+
+.avatar {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+}
+
+.opinion-contenido h4 {
+  margin: 0;
+}
+
+.acciones {
+  margin-top: 10px;
+  display: flex;
+  gap: 10px;
+}
+
+.acciones button {
+  border: none;
+  background: #f1f1f1;
+  padding: 6px 12px;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+/* PUBLICIDAD */
+.col-publicidad {
+  background: #f8f9fb;
+  padding: 20px;
+  border-radius: 15px;
+  height: fit-content;
+}
+
+.col-publicidad h3 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.banner {
+  margin-bottom: 20px;
+}
+
+.banner img {
+  width: 100%;
+  border-radius: 10px;
+}

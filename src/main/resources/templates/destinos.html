@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Agencia de Viajes</title>
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Enlace al CSS externo -->
+    <link rel="stylesheet" href="../static/style/global.css">
+    <link rel="stylesheet" href="../static/style/styleDes.css">
+    <link rel="stylesheet" href="../static/style/style.css">
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+      <a href="index.html">INICIO</a>
+      <a href="destinos.html">DESTINOS</a>
+      <a href="#" class="botonenc" onclick="mostrarFormulario()">Iniciar Sesión</a>
+      <a href="#" class="botonenc" onclick="mostrarFormulario()">Registrarse</a>
+    </nav>
+</header>
+<!-- FORMULARIO DE REGISTRO (INICIALMENTE OCULTO) -->
+    <div id="overlay" class="overlay"></div>
+    <div id="registro-container" class="registro-container">
+      <button type="button" class="cerrar-formulario" onclick="cerrarFormulario()">X</button>
+      <h3>Formulario de Registro</h3>
+      <form id="form-registro" action="ruta_al_backend" method="POST">
+        <input type="text" placeholder="Nombre" required style="width:100%; margin-bottom:10px;">
+        <input type="email" placeholder="Correo electrónico" required style="width:100%; margin-bottom:10px;">
+        <input type="tel" placeholder="Teléfono" required style="width:100%; margin-bottom:10px;"> <!-- Campo para Teléfono -->
+        <textarea placeholder="Dirección" required style="width:100%; margin-bottom:10px;"></textarea>
+        <button type="submit" style="cursor:pointer; padding: 8px 12px; background:#007bff; color:white; border:none; border-radius:4px;">
+          Registrar
+        </button>
+      </form>
+    </div>
+<div id="contenido">
+    <br><br>
+    <!-- BIENVENIDA -->
+    <div class="bienvenida">BIENVENIDA</div>
+    <p class="p">
+      Eliga la ruta de su preferencia en el catálogo,
+      puede ver las valoraciones, las rutas recomendadas
+      y luego cotizar el precio mediante el formulario al final.
+    </p>
+    <!-- ALERTA CENTRADA -->
+    <div id="alerta" class="alerta" style="display: none;">
+      ¡Genial! Ya estás registrado.
+    </div>
+
+    <div id="overlay" class="overlay" style="display: none;"></div>
+    <br>
+    <hr>
+    <br>
+    <ul id="section" class="menu-filtros">
+        <li onclick="filtrar('Ver Rutas')">Ver Rutas</li>
+        <li onclick="filtrar('Recomendado')">Recomendado</li>
+        <li onclick="filtrar('Cotizacion')">Cotización</li>
+    </ul>
+    <h2 class="nuestros-productos">NUESTROS PRODUCTOS</h2>
+<!-- SECCIÓN rutas -->
+<section class="rutas-container">
+    <div class="ruta-card">
+    <!-- Imagen -->
+    <div class="ruta-imagen">
+        <img src="https://raw.githubusercontent.com/LuisanaNapan/TripFlex-AgenciaDeViajes/refs/heads/main/img/machupiccu.jpg" alt="Ruta turística">
+    </div>
+    <!-- Contenido -->
+    <div class="ruta-info">
+        <h3>Ruta Machu Picchu</h3>
+        <p>Una de las maravillas del mundo en nuestro Perú, disponible solo por temporadas.</p>
+    <!-- Valoración -->
+    <div class="valoracion">
+        <span class="estrella">★</span>
+        <span class="estrella">★</span>
+        <span class="estrella">★</span>
+        <span class="estrella">★</span>
+        <span class="estrella">✰</span>
+        <span class="puntuacion">4.0</span>
+    </div>
+
+    <a href="#" class="comentarios">Ver comentarios</a>
+
+    <!-- Acciones -->
+    <div class="acciones">
+        <button class="btn-detalles">Ver detalles</button>
+        <button class="btn-ruta">Seleccionar ruta</button>
+    </div>
+
+    <!-- Cotizar -->
+    <div class="cotizar">
+        <button class="btn-cotizar">Cotizar</button>
+    </div>
+    </div>
+    </div>
+    <br>
+    <!------------------------------->
+    <div class="ruta-card">
+    <!-- Imagen -->
+    <div class="ruta-imagen">
+        <img src="https://i0.wp.com/blog.expan.pro/wp-content/uploads/2024/11/VINICUNCA1.jpg?resize=1000%2C716&ssl=1" alt="Ruta turística">
+    </div>
+    <!-- Contenido -->
+    <div class="ruta-info">
+        <h3>Montaña de 7 colores</h3>
+    <!-- Valoración -->
+    <div class="valoracion">
+        <span class="estrella">★</span>
+        <span class="estrella">★</span>
+        <span class="estrella">★</span>
+        <span class="estrella">★</span>
+        <span class="estrella">★</span>
+        <span class="puntuacion">5.0</span>
+    </div>
+
+    <a href="#" class="comentarios">Ver comentarios</a>
+
+    <!-- Acciones -->
+    <div class="acciones">
+        <button class="btn-detalles">Ver detalles</button>
+        <button class="btn-ruta">Seleccionar ruta</button>
+    </div>
+
+    <!-- Cotizar -->
+    <div class="cotizar">
+        <button class="btn-cotizar">Cotizar</button>
+    </div>
+    </div>
+    </div>
+    <br>
+<!------------------------------->
+    <div class="ruta-card">
+    <!-- Imagen -->
+    <div class="ruta-imagen">
+        <img src="https://majestictyt.com/wp-content/uploads/2020/10/Canotaje.jpg" alt="Ruta turística">
+    </div>
+    <!-- Contenido -->
+    <div class="ruta-info">
+        <h3>Lunahuana</h3>
+    <!-- Valoración -->
+    <div class="valoracion">
+        <span class="estrella">★</span>
+        <span class="estrella">★</span>
+        <span class="estrella">★</span>
+        <span class="estrella">★</span>
+        <span class="estrella">★</span>
+        <span class="puntuacion">5.0</span>
+    </div>
+
+    <a href="#" class="comentarios">Ver comentarios</a>
+
+    <!-- Acciones -->
+    <div class="acciones">
+        <button class="btn-detalles">Ver detalles</button>
+        <button class="btn-ruta">Seleccionar ruta</button>
+    </div>
+
+    <!-- Cotizar -->
+    <div class="cotizar">
+        <button class="btn-cotizar">Cotizar</button>
+    </div>
+    </div>
+    </div>
+    <br>
+<!------------------------------->
+    <div class="ruta-card">
+    <!-- Imagen -->
+    <div class="ruta-imagen">
+        <img src="https://www.cuscotoursperu.com/wp-content/uploads/tour-mancora-5.webp" alt="Ruta turística">
+    </div>
+    <!-- Contenido -->
+    <div class="ruta-info">
+        <h3>Mancora</h3>
+    <!-- Valoración -->
+    <div class="valoracion">
+        <span class="estrella">★</span>
+        <span class="estrella">★</span>
+        <span class="estrella">★</span>
+        <span class="estrella">★</span>
+        <span class="estrella">★</span>
+        <span class="puntuacion">5.0</span>
+    </div>
+
+    <a href="#" class="comentarios">Ver comentarios</a>
+
+    <!-- Acciones -->
+    <div class="acciones">
+        <button class="btn-detalles">Ver detalles</button>
+        <button class="btn-ruta">Seleccionar ruta</button>
+    </div>
+
+    <!-- Cotizar -->
+    <div class="cotizar">
+        <button class="btn-cotizar">Cotizar</button>
+    </div>
+    </div>
+    </div>
+    <br>
+<!------------------------------->
+    <div class="ruta-card">
+    <!-- Imagen -->
+    <div class="ruta-imagen">
+        <img src="https://www.machupicchu-tours-peru.com/wp-content/uploads/2021/03/nueva-imagen-destacada-articulos-1-11.jpg" alt="Ruta turística">
+    </div>
+    <!-- Contenido -->
+    <div class="ruta-info">
+        <h3>La huacachina</h3>
+    <!-- Valoración -->
+    <div class="valoracion">
+        <span class="estrella">★</span>
+        <span class="estrella">★</span>
+        <span class="estrella">★</span>
+        <span class="estrella">★</span>
+        <span class="estrella">★</span>
+        <span class="puntuacion">5.0</span>
+    </div>
+
+    <a href="#" class="comentarios">Ver comentarios</a>
+
+    <!-- Acciones -->
+    <div class="acciones">
+        <button class="btn-detalles">Ver detalles</button>
+        <button class="btn-ruta">Seleccionar ruta</button>
+    </div>
+
+    <!-- Cotizar -->
+    <div class="cotizar">
+        <button class="btn-cotizar">Cotizar</button>
+    </div>
+    </div>
+    </div>
+    <br>
+<!------------------------------->
+    <div class="ruta-card">
+    <!-- Imagen -->
+    <div class="ruta-imagen">
+        <img src="https://huancaya-peru.com/wp-content/uploads/2023/08/315652768_422939040047518_5493777503543601891_n.jpg" alt="Ruta turística">
+    </div>
+    <!-- Contenido -->
+    <div class="ruta-info">
+        <h3>Huancaya</h3>
+    <!-- Valoración -->
+    <div class="valoracion">
+        <span class="estrella">★</span>
+        <span class="estrella">★</span>
+        <span class="estrella">★</span>
+        <span class="estrella">★</span>
+        <span class="estrella">★</span>
+        <span class="puntuacion">5.0</span>
+    </div>
+
+    <a href="#" class="comentarios">Ver comentarios</a>
+
+    <!-- Acciones -->
+    <div class="acciones">
+        <button class="btn-detalles">Ver detalles</button>
+        <button class="btn-ruta">Seleccionar ruta</button>
+    </div>
+
+    <!-- Cotizar -->
+    <div class="cotizar">
+        <button class="btn-cotizar">Cotizar</button>
+    </div>
+    </div>
+    </div>
+    <br>
+</section>
+</div>
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+<!-- javascrip local -->
+<script src="../static/script/global.js"></script>
+<footer>
+  <p>© 2026 TripFlex, la mejor agencia de viajes.</p>
+</footer>
+</body>
+</html>
